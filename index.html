@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Frontend Mentor | Advice Generator App</title>
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main>
+    <article class="advice-card">
+
+      <p class="advice-id">
+        ADVICE #<span id="advice-number">117</span>
+      </p>
+
+      <blockquote class="advice-text">
+        <span id="advice-content">
+          It is easy to sit up and take notice, what's difficult is getting up and taking action.
+        </span>
+      </blockquote>
+
+      <picture>
+        <source
+          media="(min-width: 768px)"
+          srcset="./images/pattern-divider-desktop.svg"
+        >
+        <img
+          src="./images/pattern-divider-mobile.svg"
+          alt="divider"
+        >
+      </picture>
+
+      <button id="dice-btn" aria-label="Generate new advice">
+        <img
+          src="./images/icon-dice.svg"
+          alt="dice icon"
+        >
+      </button>
+
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
